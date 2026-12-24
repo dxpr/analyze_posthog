@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Drupal\analyze_posthog\Drush\Commands;
 
 use Drupal\analyze_posthog\Command\PostHogGoalsCommand as BaseCommand;
-use Drush\Commands\AutowireTrait;
+use Drupal\Core\DependencyInjection\AutowireTrait;
 use Symfony\Component\Console\Attribute\AsCommand;
 
 /**
