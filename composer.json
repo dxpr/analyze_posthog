@@ -4,6 +4,6 @@
   "description": "Displays PostHog analytics data (pageviews, visitors, sessions) for entities with URL paths.",
   "license": "GPL-2.0-or-later",
   "suggest": {
-    "drush/drush": "^12 || ^13 for Drush command support"
+    "drush/drush": "^12.5 || ^13 for Drush command support on Drupal 10 and 11"
   }
 }

@@ -22,7 +22,7 @@ entities with URL paths, directly in the Drupal Analyze tab.
 - **Session replay link**: Jump to PostHog session replay pre-filtered to
   the current page
 - **Drush commands**: Query analytics, view reports, check status, and
-  clear cache from CLI
+  clear cache from CLI (on Drupal 12: `vendor/bin/dr analyze:posthog:status`)
 - **Analyze Framework Integration**: Consistent reporting across all
   analysis tools
 
